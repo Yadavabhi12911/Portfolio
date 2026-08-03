@@ -45,10 +45,7 @@ I am always learning, experimenting with new technologies, and improving my deve
 
 ---
 
-## 🌐 Live Portfolio
 
-🔗 **Website:**  
-https://portfolio-green-six-94.vercel.app
 
 ---
 
